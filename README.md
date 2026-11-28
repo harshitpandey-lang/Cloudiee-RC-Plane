@@ -175,7 +175,7 @@ More importantly, it demonstrates that successful engineering rarely works perfe
 
 For detailed lessons learned, see [docs/issues-and-lessons.md](./docs/issues-and-lessons.md).
 
-<img width="1920" height="2560" alt="6091376151566684169" src="https://github.com/user-attachments/assets/69fb4f09-a768-46d3-82f1-8c9676dad03c" />
+<img width="1920" height="2560" alt="6091376151566684169" src="./6091376151566684169.jpg" />
 
 ---
 
