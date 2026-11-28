@@ -23,7 +23,7 @@ created_at: "2026-05-19"
 
 I have started making an RC plane which i will fund by myself as the project of mine was delaying a lot beacause of compoenets and all I am moving on with making an drc plane so In this journel i have made the wing of the plane which is about 80 cm by 15 cm so a massive rc plane.
 
-![tools and hardware.jpeg](../tools%20and%20hardware.jpeg)
+![tools and hardware.jpeg](../images/tools%20and%20hardware.jpeg)
 
 this is the image of the tools and componenets i will be using
 
@@ -60,7 +60,7 @@ The Hardware testing is given here under this video
 
 [https://drive.google.com/file/d/1j7J1LV8T9xTQgTsRNWiksAECy_XYEUSY/view?usp=sharing](https://drive.google.com/file/d/1j7J1LV8T9xTQgTsRNWiksAECy_XYEUSY/view?usp=sharing)
 
-![86f96b41-da4b-4228-ae72-a7de3674151a.jpg](../86f96b41-da4b-4228-ae72-a7de3674151a.jpg)
+![86f96b41-da4b-4228-ae72-a7de3674151a.jpg](../images/86f96b41-da4b-4228-ae72-a7de3674151a.jpg)
 
 Since I am using sunboard sheet of (81cm by 60 cm)
 
@@ -70,19 +70,19 @@ the best to use material is styrofoam or the depron sheet of 5mm and if by chanc
 
 keep in mind that higher density means more wingspan
 
-![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](../8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
+![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](../images/8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
 
-![25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg](../25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg)
+![25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg](../images/25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg)
 
-![d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg](../d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg)
+![d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg](../images/d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg)
 
 the final look of the plane is given here
 
 
 
-![34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg](../34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg)
+![34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg](../images/34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg)
 
-![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](../677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
+![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](../images/677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
 
 ### Recording Links
 
@@ -114,7 +114,7 @@ Works
 
 -> I created this connector with alligator lip and xt60 connector to connect the battery with the esc.
 
-![WhatsApp Image 2026-05-21 at 10.43.07 PM.jpeg](../WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
+![WhatsApp Image 2026-05-21 at 10.43.07 PM.jpeg](../images/WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
 
 -> I tested the servos and the motors and the wirings.
 
@@ -156,7 +156,7 @@ here are some videos of the testing phase&#x20;
 
 Today I completed the RC Plane and its all most done and ready to fly but since the weight is very much it might fall down and not fly . The weight of the wing is alone 346 grams while the other parts are all very heavy
 
-![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](../677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
+![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](../images/677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
 
 ### Recording Links
 
@@ -184,9 +184,9 @@ The iamges of the plane is given here&#x20;
 
 The zine page and the github repo is completed today not everything is recorded in lapse as I have done some work on my phone and some on my pc&#x20;
 
-![6091376151566684167.jpg](../6091376151566684167.jpg)
+![6091376151566684167.jpg](../images/6091376151566684167.jpg)
 
-![6091376151566684169.jpg](../6091376151566684169.jpg)
+![6091376151566684169.jpg](../images/6091376151566684169.jpg)
 
 ### Recording Links
 
@@ -236,9 +236,9 @@ The plane got completed at last and then I went for testing everything thing was
 
 So, i have to remake the body again with depron sheet.
 
-![plane cartoon.png](../plane%20cartoon.png)
+![plane cartoon.png](../images/plane%20cartoon.png)
 
-![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](../8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
+![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](../images/8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
 
 ### Recording Links
 
@@ -260,11 +260,11 @@ So, i have to remake the body again with depron sheet.
 
 I have failed twice before this one but i am sure i will succeed in this. This one is the 3rd body I am making for the plane with mounted the Brushless motor with nuts and bolts while earlier when ever I was trying to test it the motor came out of its place due to the very very high thrust force. After this one is done I will test for it to fly.
 
-![6111650201090069311.jpg](../6111650201090069311.jpg)
+![6111650201090069311.jpg](../images/6111650201090069311.jpg)
 
-![6111650201090069312.jpg](../6111650201090069312.jpg)
+![6111650201090069312.jpg](../images/6111650201090069312.jpg)
 
-![6111650201090069313.jpg](../6111650201090069313.jpg)
+![6111650201090069313.jpg](../images/6111650201090069313.jpg)
 
 Today on 30-05-26 till 10 pm ISt (Indian Standard Times) this project will be completed for 3rd test drive.
 
@@ -289,7 +289,7 @@ Today on 30-05-26 till 10 pm ISt (Indian Standard Times) this project will be co
 
 The plane is completed and ready for testing and i will do the testing tomorrow as it started to rain when i was about to go out for the test. In this recording i am just givivng some extra touch to the plane an da few adjustments. I was making here and there.
 
-![6111650201090069312.jpg](../6111650201090069312.jpg)
+![6111650201090069312.jpg](../images/6111650201090069312.jpg)
 
 ### Recording Links
 
@@ -309,7 +309,7 @@ The plane is completed and ready for testing and i will do the testing tomorrow 
 
 I have some what created the Zine page and the process is also documented and I am also recreating the repo and editting it.
 
-![6091376151566684167.jpg](../6091376151566684167.jpg)
+![6091376151566684167.jpg](../images/6091376151566684167.jpg)
 
 ### Recording Links
 
@@ -330,7 +330,7 @@ I have some what created the Zine page and the process is also documented and I 
 
 making the zine page in mobile phone as the pc is not much handy for the image editing and the zine page is somewhta ready to go and i will upload it asap by today if possible.
 
-![Final zine (later version, shown for reference)](../WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![Final zine (later version, shown for reference)](../images/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 ### Recording Links
 
@@ -351,7 +351,7 @@ making the zine page in mobile phone as the pc is not much handy for the image e
 
 zine page uploading process in the lapse is shown and the zine is also completed now for submission .&#x20;
 
-![Final zine (later version, shown for reference)](../WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![Final zine (later version, shown for reference)](../images/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 ### Recording Links
 
@@ -371,7 +371,7 @@ zine page uploading process in the lapse is shown and the zine is also completed
 
 Today i completed the zine page again and updated the github repo and am ready to resubmit. The zine page now looks like a magzine book front now
 
-![Final zine (later version, shown for reference)](../WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![Final zine (later version, shown for reference)](../images/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 **Total time spent: X**
 
@@ -393,7 +393,7 @@ Please
 
 Please
 
-![WhatsApp Image 2026-06-11 at 3.47.06 PM.jpeg](../WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![WhatsApp Image 2026-06-11 at 3.47.06 PM.jpeg](../images/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 ### Recording Links
 
