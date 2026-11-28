@@ -3,8 +3,8 @@
 ## May 21, 2026 – Final Assembly and System Testing
 
 Today I completed almost all remaining work on the aircraft.
-![WhatsApp Image 2026-05-21 at 10 43 07 PM](../WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
-![6091376151566684167](../6091376151566684167.jpg)
+![WhatsApp Image 2026-05-21 at 10 43 07 PM](../images/WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
+![6091376151566684167](../images/6091376151566684167.jpg)
 
 
 Work Completed:
