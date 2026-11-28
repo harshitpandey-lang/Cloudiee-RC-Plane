@@ -267,6 +267,8 @@ I have started to make the 2.0 model of Cloudiee with depron sheet wich a sheet 
 
 
 
+![Cloudiee rebuild project photograph (reference image)](./6111650201090069311.jpg)
+
 **Recording Links**
 
 - [https://public.lapse-hackclub.link/timelapses/M_UFjg7ugHJC/timelapse-M_UFjg7ugHJC.mp4](https://public.lapse-hackclub.link/timelapses/M_UFjg7ugHJC/timelapse-M_UFjg7ugHJC.mp4) — [Rc 2 pt 1](https://lapse.hackclub.com/timelapse/M_UFjg7ugHJC), 1h 42m tracked
