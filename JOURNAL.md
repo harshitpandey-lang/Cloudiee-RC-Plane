@@ -13,7 +13,7 @@ I have started making an RC plane which i will fund by myself as the project of 
 
 this is the image of the tools and componenets i will be using
 
-[![44157477-fd65-49fe-8e8f-f0b49818c84a.jpg](https://github.com/user-attachments/assets/51bda42c-1fcd-40e8-bd80-878ba67cd07a)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc0NjgsInB1ciI6ImJsb2JfaWQifX0=--da8ff81d4b0ef056b628344641bb85a10bea4e95/44157477-fd65-49fe-8e8f-f0b49818c84a.jpg)
+
 
 the look of the plane is here as of the wing is only completed&#x20;
 
@@ -70,7 +70,7 @@ keep in mind that higher density means more wingspan
 
 the final look of the plane is given here
 
-[![3b8c153c-16f9-4210-a72c-9b4356994017.jpg](https://github.com/user-attachments/assets/c1514574-d430-4b4b-a894-1784fdfabfa9)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4OTIsInB1ciI6ImJsb2JfaWQifX0=--96044fd4e3e32dc0ba57bd0cc1ab3b9f567c9b13/3b8c153c-16f9-4210-a72c-9b4356994017.jpg)
+
 
 ![34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg](./34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg)
 
@@ -149,7 +149,7 @@ here are some videos of the testing phase&#x20;
 Today I completed almost all remaining work on the aircraft.
 ![WhatsApp Image 2026-05-21 at 10 43 07 PM](./WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
 ![6091376151566684167](./6091376151566684167.jpg)
-![6091376151566684165](https://github.com/user-attachments/assets/84150284-532c-4834-b0c5-64f1e40d0002)
+
 
 Work Completed:
 - Attached the wings to the fuselage
@@ -265,7 +265,7 @@ The github repo is completed today not everything is recorded in lapse as I have
 
 I have started to make the 2.0 model of Cloudiee with depron sheet wich a sheet of 5 is of only 100 grams whilethe wings of the earlier ne was 346 grams and thus it failed to fly wile everything was perfect and working which brings me today i have started to work upon this plane which will be most probably completed by tommorow and then I Will move with the other project&#x20;
 
-![Screenshot (10).png](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjA4NDcsInB1ciI6ImJsb2JfaWQifX0=--e2095bdbd4210b3244a019d4ef9545dc1dbc2a74/Screenshot%20%2810%29.png)
+
 
 **Recording Links**
 
@@ -347,7 +347,7 @@ I have some what created the Zine page and the process is also documented and I 
 
 making the zine page in mobile phone as the pc is not much handy for the image editing and the zine page is somewhta ready to go and i will upload it asap by today if possible.
 
-![Screenshot (10).png](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjYwNzEsInB1ciI6ImJsb2JfaWQifX0=--6d31a13e68f0b7ff17aefa1a1c4d8f8d710b09bf/Screenshot%20%2810%29.png)
+![Final zine (later version, shown for reference)](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 **Recording Links**
 
