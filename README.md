@@ -12,7 +12,7 @@ This is an RC plane build for Hackclub. This plane is my first plane to be made 
 this project was shipped in fallout but was not approved and thus I am shipping again in forge. the project is made with watching a tutorial and my own self as well. I have watched a tutorial to make since I don't wanted to make it fail since I was using all of my resources and since it was my first project with hackclub so i wasn't also unaware that tutorials can not be used. please review it i am open if even if some time of this project is even considered.
 
 
-<img width="1200" height="1600" alt="b66bb6da-c36d-483f-9ba9-ded64c0f626d" src="https://github.com/user-attachments/assets/44e840d4-652b-4627-b1ce-6868217838ff" />
+![Cloudiee final project zine](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 # CLOUDIEE
 
@@ -48,7 +48,7 @@ This is the first RC Plane of mine I have made it with two materials 1st sunboar
 | Radio System | Flysky FS-i6 |
 | Propeller | 10×4.5 R |
 Note : be very specific with the choice of material to make the body use the ligtest option available with density lesser than 200 grams per 100 by 50 cm of 5 mm thickness 
-<img width="1280" height="720" alt="29a50790-a8a4-493f-962d-816dea0add7d" src="https://github.com/user-attachments/assets/18d30bc0-0ee4-46c7-8f28-dddda9604810" />
+![Project tools and hardware](./tools%20and%20hardware.jpeg)
 
 NOTE: Some other things were also used such as glue gun, Thermacol cutter, Scale and other geometrical tools, Wires, XT60 connector etc
 
@@ -153,7 +153,7 @@ The aircraft electronics consists of:
 - Control Linkages
 
 Detailed wirings of the electronics can be found here
-<img width="1175" height="661" alt="1fde0f3a-9efa-44f4-9804-6df43b7f1c4e" src="https://github.com/user-attachments/assets/6bed20d6-0b89-4f62-bf03-71f7e22f0c80" />
+The original wiring illustration is unavailable; refer to the circuit-design documentation below.
 
 See [hardware/circuit-design.md](./hardware/circuit-design.md) for detailed electronics information.
 
@@ -230,4 +230,4 @@ cloudiee-rc-plane/
 Special thanks to the Hack Club community and their events for which I am glad to be a part of.
 
 
-<img width="1200" height="1600" alt="b66bb6da-c36d-483f-9ba9-ded64c0f626d" src="https://github.com/user-attachments/assets/6c1bea11-0a89-47c0-87b4-5e9738561558" />
+![Cloudiee final project zine](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
