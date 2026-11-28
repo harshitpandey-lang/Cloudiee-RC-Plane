@@ -80,6 +80,6 @@ Approximately ₹5600–₹6500
 
 ✈️ **This project is entirely self-funded.** All components except the Depron sheet were purchased offline from local electronics markets in Chandni Chowk (Delhi) and Atta Market (Noida). The Depron foam board was purchased online from Tanish RC India.
 
-![tools and hardware](../tools%20and%20hardware.jpeg)
-![WhatsApp Image 2026-05-21 at 10 43 07 PM](../WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
+![tools and hardware](../images/tools%20and%20hardware.jpeg)
+![WhatsApp Image 2026-05-21 at 10 43 07 PM](../images/WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
 
