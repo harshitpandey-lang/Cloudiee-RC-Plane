@@ -3,9 +3,9 @@
 ## May 21, 2026 – Final Assembly and System Testing
 
 Today I completed almost all remaining work on the aircraft.
-<img width="1200" height="1600" alt="WhatsApp Image 2026-05-21 at 10 43 07 PM" src="https://github.com/user-attachments/assets/4a72d1f5-3fef-432b-a87b-1f5f3aad42bb" />
-<img width="1920" height="2560" alt="6091376151566684167" src="https://github.com/user-attachments/assets/020f6f91-2af4-4928-a96a-9d672a0ba89a" />
-<img width="800" height="600" alt="6091376151566684165" src="https://github.com/user-attachments/assets/84150284-532c-4834-b0c5-64f1e40d0002" />
+![WhatsApp Image 2026-05-21 at 10 43 07 PM](../WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
+![6091376151566684167](../6091376151566684167.jpg)
+
 
 Work Completed:
 - Attached the wings to the fuselage
