@@ -9,7 +9,7 @@ created_at: "2026-05-19"
 
 I have started making an RC plane which i will fund by myself as the project of mine was delaying a lot beacause of compoenets and all I am moving on with making an drc plane so In this journel i have made the wing of the plane which is about 80 cm by 15 cm so a massive rc plane.
 
-[![tools and hardware.jpeg](https://github.com/user-attachments/assets/21a2e239-8176-484f-91d3-1acdc0f3c4f3)](<https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc0NjcsInB1ciI6ImJsb2JfaWQifX0=--b373bf52713533e67537528e1c9ba60f98f48c7e/tools and hardware.jpeg>)
+![tools and hardware.jpeg](./tools%20and%20hardware.jpeg)
 
 this is the image of the tools and componenets i will be using
 
@@ -52,7 +52,7 @@ The Hardware testing is given here under this video
 
 [https://drive.google.com/file/d/1j7J1LV8T9xTQgTsRNWiksAECy_XYEUSY/view?usp=sharing](https://drive.google.com/file/d/1j7J1LV8T9xTQgTsRNWiksAECy_XYEUSY/view?usp=sharing)
 
-[![86f96b41-da4b-4228-ae72-a7de3674151a.jpg](https://github.com/user-attachments/assets/9f96437d-74c4-4c10-9862-5d4dbd9e82a8)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4NzQsInB1ciI6ImJsb2JfaWQifX0=--eb1eae2eb9f6d0c7a67549b98c63e46248709de4/86f96b41-da4b-4228-ae72-a7de3674151a.jpg)
+![86f96b41-da4b-4228-ae72-a7de3674151a.jpg](./86f96b41-da4b-4228-ae72-a7de3674151a.jpg)
 
 Since I am using sunboard sheet of (81cm by 60 cm)
 
@@ -62,19 +62,19 @@ the best to use material is styrofoam or the depron sheet of 5mm and if by chanc
 
 keep in mind that higher density means more wingspan
 
-[![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](https://github.com/user-attachments/assets/f58ac300-a5d7-4971-bcef-6781a79e9fae)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4NzksInB1ciI6ImJsb2JfaWQifX0=--69e75b55fa10b38dc9172d936c83ab4770416974/8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
+![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](./8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
 
-[![25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg](https://github.com/user-attachments/assets/d032c008-9803-4625-bc3a-787a458ba7d6)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4ODAsInB1ciI6ImJsb2JfaWQifX0=--436a5f077e256bea41878113398e50c26f6f4479/25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg)
+![25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg](./25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg)
 
-[![d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg](https://github.com/user-attachments/assets/659b051c-c20e-4def-8e37-c749cd358411)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4ODEsInB1ciI6ImJsb2JfaWQifX0=--f9c8d0bb6b8a0dfbc8ebb7c365956ccdb24e079f/d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg)
+![d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg](./d5b039aa-bd4c-4296-bffe-3dafa6de689c.jpg)
 
 the final look of the plane is given here
 
 [![3b8c153c-16f9-4210-a72c-9b4356994017.jpg](https://github.com/user-attachments/assets/c1514574-d430-4b4b-a894-1784fdfabfa9)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4OTIsInB1ciI6ImJsb2JfaWQifX0=--96044fd4e3e32dc0ba57bd0cc1ab3b9f567c9b13/3b8c153c-16f9-4210-a72c-9b4356994017.jpg)
 
-[![34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg](https://github.com/user-attachments/assets/f838339a-d10e-4139-b8e9-6444d5d698ab)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4OTMsInB1ciI6ImJsb2JfaWQifX0=--3bc1cbaee7c184cdfac9da098b12b66e87af583e/34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg)
+![34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg](./34145377-a868-4d2d-a5b4-f1a7f6aed708.jpg)
 
-[![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](https://github.com/user-attachments/assets/33f8c9d2-58dd-49b0-b3d6-64a361cd6a6f)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc4OTQsInB1ciI6ImJsb2JfaWQifX0=--e0b7c8f72ec08d418d23950ed1b2321623fa7a30/677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
+![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](./677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
 
 **Recording Links**
 
@@ -118,7 +118,7 @@ Works
 
 -> I created this connector with alligator lip and xt60 connector to connect the battery with the esc.
 
-[![WhatsApp Image 2026-05-21 at 10.43.07 PM.jpeg](https://github.com/user-attachments/assets/4a72d1f5-3fef-432b-a87b-1f5f3aad42bb)](<https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTgyMzAsInB1ciI6ImJsb2JfaWQifX0=--3341196db5b51588d31ae459d8386f9502ad6eed/WhatsApp Image 2026-05-21 at 10.43.07 PM.jpeg>)
+![WhatsApp Image 2026-05-21 at 10.43.07 PM.jpeg](./WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
 
 -> I tested the servos and the motors and the wirings.
 
@@ -147,8 +147,8 @@ here are some videos of the testing phase&#x20;
 **Lapse: ~52m**
 
 Today I completed almost all remaining work on the aircraft.
-![WhatsApp Image 2026-05-21 at 10 43 07 PM](https://github.com/user-attachments/assets/4a72d1f5-3fef-432b-a827-e4b80863efab)
-![6091376151566684167](https://github.com/user-attachments/assets/020f6f91-2af4-4928-a96a-9d672a0ba89a)
+![WhatsApp Image 2026-05-21 at 10 43 07 PM](./WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
+![6091376151566684167](./6091376151566684167.jpg)
 ![6091376151566684165](https://github.com/user-attachments/assets/84150284-532c-4834-b0c5-64f1e40d0002)
 
 Work Completed:
@@ -230,7 +230,7 @@ https://github.com/user-attachments/assets/241ec515-f08a-4c13-a7b3-49a99a80f172
 
 Today I completed the RC Plane and its all most done and ready to fly but since the weight is very much it might fall down and not fly . The weight of the wing is alone 346 grams while the other parts are all very heavy
 
-[![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](https://github.com/user-attachments/assets/33f8c9d2-58dd-49b0-b3d6-64a361cd6a6f)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTg1ODcsInB1ciI6ImJsb2JfaWQifX0=--f64c91c9746c1dd57625f848610ed726c18a131a/677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
+![677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg](./677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
 
 **Recording Links**
 
@@ -249,9 +249,9 @@ The iamges of the plane is given here&#x20;
 
 The github repo is completed today not everything is recorded in lapse as I have done some work on my phone and some on my pc&#x20;
 
-[![6091376151566684167.jpg](https://github.com/user-attachments/assets/020f6f91-2af4-4928-a96a-9d672a0ba89a)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTg5MjEsInB1ciI6ImJsb2JfaWQifX0=--4067fd566dc586c960eb0432a220369f3f4ca4c1/6091376151566684167.jpg)
+![6091376151566684167.jpg](./6091376151566684167.jpg)
 
-[![6091376151566684169.jpg](https://github.com/user-attachments/assets/69fb4f09-a768-46d3-82f1-8c9676dad03c)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTg5MjMsInB1ciI6ImJsb2JfaWQifX0=--2fec0032b1f849fee9fde3783579b4757456be67/6091376151566684169.jpg)
+![6091376151566684169.jpg](./6091376151566684169.jpg)
 
 **Recording Links**
 
@@ -285,9 +285,9 @@ The plane got completed at last and then I went for testing everything thing was
 
 So, i have to remake the body again with depron sheet.
 
-[![plane cartoon.png](https://github.com/user-attachments/assets/e3273ef9-70ab-488b-909b-76d85754d971)](<https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjE1MjEsInB1ciI6ImJsb2JfaWQifX0=--1fb096a2616439ed811c092e71e3c221813f1c99/plane cartoon.png>)
+![plane cartoon.png](./plane%20cartoon.png)
 
-[![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](https://github.com/user-attachments/assets/f58ac300-a5d7-4971-bcef-6781a79e9fae)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjE1MjMsInB1ciI6ImJsb2JfaWQifX0=--97c762b8ba4ff7c91d7629ddd3cf0bc3403f4ce8/8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
+![8d25ec6a-dda2-400b-a79a-32511ef69449.jpg](./8d25ec6a-dda2-400b-a79a-32511ef69449.jpg)
 
 **Recording Links**
 
@@ -301,11 +301,11 @@ So, i have to remake the body again with depron sheet.
 
 I have failed twice before this one but i am sure i will succeed in this. This one is the 3rd body I am making for the plane with mounted the Brushless motor with nuts and bolts while earlier when ever I was trying to test it the motor came out of its place due to the very very high thrust force. After this one is done I will test for it to fly.
 
-![6111650201090069311.jpg](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjMyODksInB1ciI6ImJsb2JfaWQifX0=--69aee1cf52317922eaa30dc974a8e19be9cc001e/6111650201090069311.jpg)
+![6111650201090069311.jpg](./6111650201090069311.jpg)
 
-![6111650201090069312.jpg](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjMyOTAsInB1ciI6ImJsb2JfaWQifX0=--a0102edfb4d3a1ffaf4fdf2e677a06b7cba08912/6111650201090069312.jpg)
+![6111650201090069312.jpg](./6111650201090069312.jpg)
 
-![6111650201090069313.jpg](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjMyOTEsInB1ciI6ImJsb2JfaWQifX0=--39faf7ddd893bd66021195364bd2ad54bfa79ae3/6111650201090069313.jpg)
+![6111650201090069313.jpg](./6111650201090069313.jpg)
 
 Today on 30-05-26 till 10 pm ISt (Indian Standard Times) this project will be completed for 3rd test drive.
 
@@ -322,7 +322,7 @@ Today on 30-05-26 till 10 pm ISt (Indian Standard Times) this project will be co
 
 The plane is completed and ready for testing and i will do the testing tomorrow as it started to rain when i was about to go out for the test. In this recording i am just givivng some extra touch to the plane an da few adjustments. I was making here and there.
 
-![6111650201090069312.jpg](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjQzNDYsInB1ciI6ImJsb2JfaWQifX0=--aebcd165f965da156b7f50b6da3bfac3fa9179b8/6111650201090069312.jpg)
+![6111650201090069312.jpg](./6111650201090069312.jpg)
 
 **Recording Links**
 
@@ -334,7 +334,7 @@ The plane is completed and ready for testing and i will do the testing tomorrow 
 
 I have some what created the Zine page and the process is also documented and I am also recreating the repo and editting it.
 
-[![6091376151566684167.jpg](https://github.com/user-attachments/assets/020f6f91-2af4-4928-a96a-9d672a0ba89a)](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjU1NTQsInB1ciI6ImJsb2JfaWQifX0=--223752c88af7f028426a865a83bb6b836dc5248b/6091376151566684167.jpg)
+![6091376151566684167.jpg](./6091376151566684167.jpg)
 
 **Recording Links**
 
@@ -359,7 +359,7 @@ making the zine page in mobile phone as the pc is not much handy for the image e
 # June 3, 2026: Uploading the zine
 
 zine page uploading process in the lapse is shown and the zine is also completed now for submission .&#x20;
-![WhatsApp Image 2026-06-11 at 3.47.06 PM.jpeg](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzExNjYsInB1ciI6ImJsb2JfaWQifX0=--d5d5bba615eb1134ebeff6c5396feb422d6f0372/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![WhatsApp Image 2026-06-11 at 3.47.06 PM.jpeg](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 **Recording Links**
 
@@ -370,7 +370,7 @@ zine page uploading process in the lapse is shown and the zine is also completed
 
 # June 11, 2026: Updating the zine for submission
 the zine is comleted and good to go and the project si completed 
-![WhatsApp Image 2026-06-11 at 3.47.06 PM.jpeg](https://fallout.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzExNjYsInB1ciI6ImJsb2JfaWQifX0=--d5d5bba615eb1134ebeff6c5396feb422d6f0372/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![WhatsApp Image 2026-06-11 at 3.47.06 PM.jpeg](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 **Recording Links**
 
