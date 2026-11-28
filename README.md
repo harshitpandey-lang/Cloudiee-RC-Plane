@@ -12,7 +12,7 @@ This is an RC plane build for Hackclub. This plane is my first plane to be made 
 this project was shipped in fallout but was not approved and thus I am shipping again in forge. the project is made with watching a tutorial and my own self as well. I have watched a tutorial to make since I don't wanted to make it fail since I was using all of my resources and since it was my first project with hackclub so i wasn't also unaware that tutorials can not be used. please review it i am open if even if some time of this project is even considered.
 
 
-![Cloudiee final project zine](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+![Cloudiee final project zine](images/WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
 
 # CLOUDIEE
 
@@ -48,7 +48,7 @@ This is the first RC Plane of mine I have made it with two materials 1st sunboar
 | Radio System | Flysky FS-i6 |
 | Propeller | 10×4.5 R |
 Note : be very specific with the choice of material to make the body use the ligtest option available with density lesser than 200 grams per 100 by 50 cm of 5 mm thickness 
-![Project tools and hardware](./tools%20and%20hardware.jpeg)
+![Project tools and hardware](images/tools%20and%20hardware.jpeg)
 
 NOTE: Some other things were also used such as glue gun, Thermacol cutter, Scale and other geometrical tools, Wires, XT60 connector etc
 
@@ -70,11 +70,19 @@ NOTE: Some other things were also used such as glue gun, Thermacol cutter, Scale
 ## Build Gallery
 ### Airframe Construction
 
+![Airframe construction](images/25e781db-2eb1-4d31-8ccb-ccdca1b846f3.jpg)
+
 ### Electronics Installation
+
+![Project connector photograph](images/WhatsApp%20Image%202026-05-21%20at%2010.43.07%20PM.jpeg)
 
 ### Final Aircraft
 
+![Completed aircraft](images/677a5b36-471f-44bb-abe2-b71f38dae9ca.jpg)
+
 ### Flight Testing
+
+![Aircraft field photograph](images/6091376151566684169.jpg)
 
 More images can be found in the [media/images/](./media/images/) folder.
 
@@ -175,7 +183,7 @@ More importantly, it demonstrates that successful engineering rarely works perfe
 
 For detailed lessons learned, see [docs/issues-and-lessons.md](./docs/issues-and-lessons.md).
 
-<img width="1920" height="2560" alt="6091376151566684169" src="./6091376151566684169.jpg" />
+<img width="1920" height="2560" alt="6091376151566684169" src="images/6091376151566684169.jpg" />
 
 ---
 
@@ -194,11 +202,17 @@ Planned Upgrades include:
 
 ---
 
+## Design documentation
+
+No custom PCB or CAD model was created for this version. See [PCB notes](pcb/README.md) and [CAD notes](hardware/cad/README.md).
+
 ## Repository Structure
 
 ```
 cloudiee-rc-plane/
 ├── README.md
+├── JOURNAL.md
+├── images/
 ├── hardware/
 │   ├── README.md
 │   ├── bom.md
@@ -230,4 +244,4 @@ cloudiee-rc-plane/
 Special thanks to the Hack Club community and their events for which I am glad to be a part of.
 
 
-![Cloudiee final project zine](./WhatsApp%20Image%202026-06-11%20at%203.47.06%20PM.jpeg)
+
